@@ -18,12 +18,12 @@ Let's try to build the Parthenon. Here's what you'll end up with after we're don
 
 [image of complete parthenon]
 
-# Customizing a model
-
 Pillars are a defining feature of the Parthenon, so let's start with that. 
 
 1. Click on the "Pillars" folder under "ArchitectureKit" in the Asset Explorer.
 2. Drag and drop the "Pillar1x4_5Rnd" model into the Viewport
+
+![A scene with a pillar](https://i.imgur.com/mTGZska.png)
 
 The models in the architecture kit are all blank by default, so that you can color and texture them to your liking. Let's customize the pillar with a new texture.
 
@@ -37,6 +37,8 @@ The models in the architecture kit are all blank by default, so that you can col
 8. Save the scene. Call it "pillar".
 9. Return to the original scene.
 
+![A scene with a customized pillar](https://i.imgur.com/XctOaa9.png)
+
 Now that we've got a customized pillar, let's create a group of three of them and cap them with a square pillar.
 
 1. Select the pillar and type `Ctrl+D` to duplicate it.
@@ -48,7 +50,9 @@ Now that we've got a customized pillar, let's create a group of three of them an
 7. This time, click on "Load..." and select the material file we saved earlier.
 8. Save the scene as "square-pillar"
 9. Return to the original scene.
-10. Rotate and move the square pillar so that it sits on top of our three round pillars.
+10. Rotate, scale and move the square pillar so that it sits on top of our three round pillars.
+
+![A scene with pillars and a capstone](https://i.imgur.com/OAkgCgs.png)
 
 You've probably noticed the ends of our pillars are open. Let's close them with trim blocks.
 
@@ -58,12 +62,14 @@ You've probably noticed the ends of our pillars are open. Let's close them with 
 4. Duplicate the cap and move it to the other end of the square pillar.
 5. Finally, save the scene as "pillars".
 
+![Pillars with end caps](https://i.imgur.com/Rou4hhC.png)
+
 Now that we've created our own building block for three pillars, let's use it to build the parthenon.
 
 1. Create a new scene.
 2. Drag and drop "Floor4x4x1_5Bloc" into the Viewport.
 3. Edit it and give it our limestone material.
-4. Return to the original scene.
+4. Save the scene and return to the original scene.
 4. Duplicate the floor five times and move them into place.
 2. Drag and drop "pillars" into the Viewport.
 3. Duplicate the pillars three times and move them into place.
