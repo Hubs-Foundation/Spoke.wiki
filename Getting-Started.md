@@ -86,5 +86,11 @@ Now that we've created our own building block for three pillars, let's use it to
 
 ![Parthenon that you built!](https://i.imgur.com/Wl7aCvU.png)
 
+## Export the scene to a GLTF
+
+Click on "Export Scene" in the "File" menu and choose a location and folder name. Spoke will output a GLTF with texture and geometry files that you can use elsewhere.
+
+---
+
 That's it! Thanks for trying Spoke out. Stay tuned for another installment of this tutorial when we add the ability 
 to export a scene to Hubs!
