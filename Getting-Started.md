@@ -8,7 +8,7 @@ Use `npm` to install `spoke`.
 
 Run the `spoke` command with a path to a folder.
 Spoke will create the folder if it doesn't exist and will initialize it with some assets.
-It will then open your browser with the spoke interface.
+It will then open your browser with the Spoke interface.
 
 `$ spoke ~/a/path/of/your/choosing/parthenon/`
 
@@ -18,7 +18,7 @@ Spoke includes a handy architecture kit with building blocks that you can use to
 
 Let's try to build the Parthenon. Here's what you'll end up with after we're done.
 
-[![Parthenon that will build](images/parthenon-complete.png)](images/parthenon-complete.png)
+[![Parthenon that you will build](images/parthenon-complete.png)](images/parthenon-complete.png)
 
 Pillars are a defining feature of the Parthenon, so let's start with that.
 
@@ -64,7 +64,7 @@ You've probably noticed the ends of our pillars are open. Let's close them with 
 
 1. Drag and drop "TrimCapFull" from the "Trim" folder Asset Explorer panel.
 2. Edit the model and give it our limestone material.
-3. Save the cap as "cap" and return to the original scene.
+3. Save the scene as "cap" and return to the original scene.
 4. Rotate, scale and move the trim cap to the end of the square pillar.
 4. Duplicate the cap and move it to the other end of the square pillar.
 5. Finally, save the scene as "pillars".
