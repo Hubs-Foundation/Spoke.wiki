@@ -6,8 +6,8 @@ Use `npm` to install `spoke`.
 
 ## Starting a new spoke project
 
-Run the `spoke` command with a path to a directory.
-Spoke will create the directory if it doesn't exist and will initialize it with some assets.
+Run the `spoke` command with a path to a folder.
+Spoke will create the folder if it doesn't exist and will initialize it with some assets.
 It will then open your browser with the spoke interface.
 
 `$ spoke ~/a/path/of/your/choosing/parthenon/`
@@ -35,7 +35,7 @@ Let's customize the pillar with a new texture.
 3. Click on "Save As..." in the "Standard Material" component in the Properties panel.
 4. Save the material as "limestone".
 5. Click on the file selector button on the "Base Color Texture" property.
-6. Choose the "ArchMods_Limestone_Base_Color" file from the "Parthenon" directory.
+6. Choose the "ArchMods_Limestone_Base_Color" file from the "Parthenon" folder.
 7. Save the material.
 8. Save the scene. Call it "pillar".
 9. Return to the original scene by clicking "&lt;unsaved&gt;" in the Hierarchy panel.
@@ -62,10 +62,10 @@ Now that we've got a customized pillar, let's create a group of three of them an
 
 You've probably noticed the ends of our pillars are open. Let's close them with trim blocks.
 
-1. Drag and drop "TrimCapFull" from the Asset Explorer panel.
+1. Drag and drop "TrimCapFull" from the "Trim" folder Asset Explorer panel.
 2. Edit the model and give it our limestone material.
-3. Save the cap and return to the original scene and rotate.
-4. Scale and move the trim cap to the end of the square pillar.
+3. Save the cap as "cap" and return to the original scene.
+4. Rotate, scale and move the trim cap to the end of the square pillar.
 4. Duplicate the cap and move it to the other end of the square pillar.
 5. Finally, save the scene as "pillars".
 
