@@ -1,1 +1,14 @@
-Coming soon!
+
+<table>
+<tr><th> Action </th><th> Key </th><th> Notes </th></tr>
+<tr><td> Move Tool </td><td><kbd> W </kbd></td><td> Only in the Viewport panel </td></tr>
+<tr><td> Rotate Tool </td><td><kbd> E </kbd></td><td> Only in the Viewport panel </td></tr>
+<tr><td> Scale Tool </td><td><kbd> R </kbd></td><td> Only in the Viewport panel </td></tr>
+<tr><td> Delete </td><td><kbd> Delete </kbd></td><td> In the Viewport panel and the Hierarchy panel </td></tr>
+<tr><td> Duplicate </td><td><kbd> Ctrl/Command + D </kbd></td><td> In the Viewport panel and the Hierarchy panel </td></tr>
+<tr><td> Undo </td><td><kbd> Ctrl/Command + Z </kbd></td><td> In the Viewport panel and the Hierarchy panel </td></tr>
+<tr><td> Redo </td><td><kbd> Ctrl/Command + Shift + Z </kbd></td><td> In the Viewport panel and the Hierarchy panel </td></tr>
+<tr><td> Save </td><td><kbd> Ctrl/Command + S </kbd></td><td> In the Viewport panel and the Hierarchy panel </td></tr>
+<tr><td> Save As </td><td><kbd> Ctrl/Command + Shift + S </kbd></td><td> In the Viewport panel and the Hierarchy panel </td></tr>
+</table>
+
