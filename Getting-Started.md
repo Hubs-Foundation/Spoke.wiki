@@ -18,14 +18,14 @@ Spoke includes a handy architecture kit with building blocks that you can use to
 
 Let's try to build the Parthenon. Here's what you'll end up with after we're done.
 
-![Parthenon that will build](https://i.imgur.com/Wl7aCvU.png)
+[![Parthenon that will build](https://i.imgur.com/Wl7aCvU.png)](https://i.imgur.com/Wl7aCvU.png)
 
 Pillars are a defining feature of the Parthenon, so let's start with that.
 
 1. Click on the "Pillars" folder under "ArchitectureKit" in the Asset Explorer panel.
 2. Drag and drop the "Pillar1x4_5Rnd" model into the Viewport panel.
 
-![A scene with a pillar](https://i.imgur.com/mTGZska.png)
+[![A scene with a pillar](https://i.imgur.com/mTGZska.png)](https://i.imgur.com/mTGZska.png)
 
 The models in the architecture kit are all blank by default, so that you can color and texture them to your liking.
 Let's customize the pillar with a new texture.
@@ -40,7 +40,7 @@ Let's customize the pillar with a new texture.
 8. Save the scene. Call it "pillar".
 9. Return to the original scene by clicking "<unsaved>" in the Hierarchy panel.
 
-![A scene with a customized pillar](https://i.imgur.com/XctOaa9.png)
+[![A scene with a customized pillar](https://i.imgur.com/XctOaa9.png)](https://i.imgur.com/XctOaa9.png)
 
 Now that we've got a customized pillar, let's create a group of three of them and cap them with a square pillar.
 
@@ -58,7 +58,7 @@ Now that we've got a customized pillar, let's create a group of three of them an
 10. Press "R" to scale the pillar and scale it to span across the three columns
 10. Press "W" to switch back to movement controls.
 
-![A scene with pillars and a capstone](https://i.imgur.com/OAkgCgs.png)
+[![A scene with pillars and a capstone](https://i.imgur.com/OAkgCgs.png)](https://i.imgur.com/OAkgCgs.png)
 
 You've probably noticed the ends of our pillars are open. Let's close them with trim blocks.
 
@@ -69,7 +69,7 @@ You've probably noticed the ends of our pillars are open. Let's close them with 
 4. Duplicate the cap and move it to the other end of the square pillar.
 5. Finally, save the scene as "pillars".
 
-![Pillars with end caps](https://i.imgur.com/Rou4hhC.png)
+[![Pillars with end caps](https://i.imgur.com/Rou4hhC.png)](https://i.imgur.com/Rou4hhC.png)
 
 Now that we've created our own building block for three pillars, let's use it to build the parthenon.
 
@@ -83,7 +83,7 @@ Now that we've created our own building block for three pillars, let's use it to
 1. Drag and drop "StairsFlt2x2x1_5Bloc" into the Viewport panel, edit it and give it our limestone material.
 1. Return to the original scene and save it as "parthenon".
 
-![Parthenon that you built!](https://i.imgur.com/Wl7aCvU.png)
+[![Parthenon that you built!](https://i.imgur.com/Wl7aCvU.png)](https://i.imgur.com/Wl7aCvU.png)
 
 ## Export the scene to a GLTF
 
