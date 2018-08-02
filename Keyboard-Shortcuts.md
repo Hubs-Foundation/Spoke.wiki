@@ -1,3 +1,4 @@
+
 <table>
 <tr><th> Action </th>		<th> Key </th>					<th> Notes </th></tr>
 <tr><td> Move Tool </td>	<td><kbd> W </kbd></td>				<td> Only in the Viewport panel </td></tr>
