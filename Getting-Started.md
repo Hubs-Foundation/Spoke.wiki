@@ -47,7 +47,7 @@ Now that we've got a customized pillar, let's create a group of three of them an
 1. Select the pillar and type `Ctrl+D` to duplicate it.
 2. Move the pillar two steps away.
 3. Do that one more time to create three pillars.
-4. Drag and drop "Pillar1x4_Sq" into the Viewport panel.
+4. Drag and drop "Pillar1x4_5Sq" into the Viewport panel.
 5. Right-click on it and click "Edit Prefab".
 6. Click on "Pillar1x4_5SqShape" in the Hierarchy panel.
 7. This time, click on "Load..." and select the material file we saved earlier.
