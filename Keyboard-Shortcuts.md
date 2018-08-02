@@ -1,14 +1,12 @@
-
 <table>
-<tr><th> Action </th><th> Key </th><th> Notes </th></tr>
-<tr><td> Move Tool </td><td><kbd> W </kbd></td><td> Only in the Viewport panel </td></tr>
-<tr><td> Rotate Tool </td><td><kbd> E </kbd></td><td> Only in the Viewport panel </td></tr>
-<tr><td> Scale Tool </td><td><kbd> R </kbd></td><td> Only in the Viewport panel </td></tr>
-<tr><td> Delete </td><td><kbd> Delete </kbd></td><td> In the Viewport panel and the Hierarchy panel </td></tr>
-<tr><td> Duplicate </td><td><kbd> Ctrl/⌘ + D </kbd></td><td> In the Viewport panel and the Hierarchy panel </td></tr>
-<tr><td> Undo </td><td><kbd> Ctrl/⌘ + Z </kbd></td><td> In the Viewport panel and the Hierarchy panel </td></tr>
-<tr><td> Redo </td><td><kbd> Ctrl/⌘ + Shift + Z </kbd></td><td> In the Viewport panel and the Hierarchy panel </td></tr>
-<tr><td> Save </td><td><kbd> Ctrl/⌘ + S </kbd></td><td> In the Viewport panel and the Hierarchy panel </td></tr>
-<tr><td> Save As </td><td><kbd> Ctrl/⌘ + Shift + S </kbd></td><td> In the Viewport panel and the Hierarchy panel </td></tr>
+<tr><th> Action </th>		<th> Key </th>					<th> Notes </th></tr>
+<tr><td> Move Tool </td>	<td><kbd> W </kbd></td>				<td> Only in the Viewport panel </td></tr>
+<tr><td> Rotate Tool </td>	<td><kbd> E </kbd></td>				<td> Only in the Viewport panel </td></tr>
+<tr><td> Scale Tool </td>	<td><kbd> R </kbd></td>				<td> Only in the Viewport panel </td></tr>
+<tr><td> Delete </td>		<td><kbd> Delete </kbd></td>			<td> In the Viewport panel and the Hierarchy panel </td></tr>
+<tr><td> Duplicate </td>	<td><kbd> Ctrl/Cmd + D </kbd></td>		<td> In the Viewport panel and the Hierarchy panel </td></tr>
+<tr><td> Undo </td>		<td><kbd> Ctrl/Cmd + Z </kbd></td>		<td> In the Viewport panel and the Hierarchy panel </td></tr>
+<tr><td> Redo </td>		<td><kbd> Ctrl/Cmd + Shift + Z </kbd></td>	<td> In the Viewport panel and the Hierarchy panel </td></tr>
+<tr><td> Save </td>		<td><kbd> Ctrl/Cmd + S </kbd></td>		<td> In the Viewport panel and the Hierarchy panel </td></tr>
+<tr><td> Save As </td>		<td><kbd> Ctrl/Cmd + Shift + S </kbd></td>	<td> In the Viewport panel and the Hierarchy panel </td></tr>
 </table>
-
