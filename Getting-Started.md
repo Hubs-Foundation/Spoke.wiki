@@ -38,7 +38,7 @@ Let's customize the pillar with a new texture.
 6. Choose the "ArchMods_Limestone_Base_Color" file from the "Parthenon" directory.
 7. Save the material.
 8. Save the scene. Call it "pillar".
-9. Return to the original scene by clicking "<unsaved>" in the Hierarchy panel.
+9. Return to the original scene by clicking "&lt;unsaved&gt;" in the Hierarchy panel.
 
 [![A scene with a customized pillar](images/parthenon-custom-pillar.png)](images/parthenon-custom-pillar.png)
 
@@ -47,12 +47,12 @@ Now that we've got a customized pillar, let's create a group of three of them an
 1. Select the pillar and type `Ctrl+D` to duplicate it.
 2. Move the pillar two steps away.
 3. Do that one more time to create three pillars.
-4. Drag and drop "Pillar1x4_Sq" into the Viewport panel.
+4. Drag and drop "Pillar1x4_5Sq" into the Viewport panel.
 5. Right-click on it and click "Edit Prefab".
 6. Click on "Pillar1x4_5SqShape" in the Hierarchy panel.
 7. This time, click on "Load..." and select the material file we saved earlier.
 8. Save the scene as "square-pillar".
-9. Return to the original scene by clicking "<unsaved>" in the Hierarchy panel.
+9. Return to the original scene by clicking "&lt;unsaved&gt;" in the Hierarchy panel.
 9. Press "E" on your keyboard to rotate the square pillar.
 10. Rotate and move the square pillar so that it sits on top of our three round pillars.
 10. Press "R" to scale the pillar and scale it to span across the three columns
