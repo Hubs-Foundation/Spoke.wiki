@@ -15,7 +15,6 @@ It will then open your browser with the spoke interface.
 ## Let's build the Parthenon!
 
 Spoke includes a handy architecture kit with building blocks that you can use to create many types of buildings and spaces.
-The project also comes with an example scene that you can start with.
 
 Let's try to build the Parthenon. Here's what you'll end up with after we're done.
 
