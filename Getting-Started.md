@@ -91,5 +91,6 @@ Click on "Export Scene" in the "File" menu and choose a location and folder name
 
 ---
 
-That's it! Thanks for trying Spoke out. Stay tuned for another installment of this tutorial when we add the ability 
-to export a scene to Hubs!
+That's it! Thanks for trying Spoke out.
+
+Your next step is to [export your scene to Mozilla Hubs](https://github.com/MozillaReality/Spoke/wiki/Exporting-to-Mozilla-Hubs-with-GitHub-Pages).
