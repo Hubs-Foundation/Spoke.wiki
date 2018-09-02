@@ -48,6 +48,10 @@ Support for adding sticky zones.
 
 Add support for adding a super spawner. Probably pretty easy after 1.2 works.
 
+## v1.?
+
+General UX improvements to consider slotting in anywhere before 2.0: multi-select, basic grouping in hierarchy view, perspective/orthographic toggle, front/left/side camera toggle, center view on object/origin, pivot point adjustment, hide/show all side panels, quad viewports, snap-to-ground.
+
 ## v2.0
 
 Finally introduce "Advanced" mode. The primary goal of advanced mode is to allow more sophisticated GLTF scene composition in Spoke.
@@ -61,6 +65,3 @@ Turning on "Advanced" mode will re-enable:
 
 v2.0 will also introduce the new scene format, as well as prefabs/variants for grouping/instancing of objects in the scene.
 
---
-
-General UX improvements to consider slotting in anywhere: multi-select, basic grouping in hierarchy view, perspective/orthographic toggle, front/left/side camera toggle, center view on object/origin, pivot point adjustment, hide/show all side panels, quad viewports, snap-to-ground.
