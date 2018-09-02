@@ -9,8 +9,8 @@ v1.0 release targets a very specific use case: I want to take a URL from Sketchf
   - I don't need my own hosting for the assets
   - There's a landing page I can point people to in order to check it out
 
-Incidental things that will also be possible to do in this release:
-  - Compose multiple GLTF resources into a scene (eg adding "props" from Sketchfab into a scene, or your own GLTF files)
+Things that will also be possible to do in this release, just due to the feature set:
+  - Compose multiple GLTF resources into a single scene (eg adding "props" from Sketchfab into a scene, or your own GLTF files)
   - Exporting the scene to a GLB for use outside of Hubs
 
 This release will dial back Spoke to a "Beginner" mode, which hides the Asset Explorer, "Add" and "Remove" component buttons, and "Add node" from hierarchy. (For now, this just means turning these areas off in code.) These features should be flipped dark, and re-enabled when we launch 2.0 that will be focused on more sophisticated scene authoring.
