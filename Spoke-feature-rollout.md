@@ -13,7 +13,7 @@ We'll add a big "Add" button to the bottom right of the viewport, that will let 
   - User can enter a URL or choose from a file explorer.
   - If they enter a URL, its assumed to be a GLB/GLTF URL or a Sketchfab/Poly URL which needs to be resolved via reticulum. For the URL case, the asset is downloaded into a new "imports" folder in the project folder and linked in automatically.
 
-v1.0.0 supports nav mesh generation, and the nav mesh is also embedded into the exported GLB as a collision mesh for physics objects.
+v1.0 supports nav mesh generation, and the nav mesh is also embedded into the exported GLB as a collision mesh for physics objects. (Objects will go through walls but not the floor)
 
 Animations from Sketchfab/Poly models should be enabled.
 
@@ -30,6 +30,8 @@ General UX improvements to consider slotting in anywhere: multi-select, basic gr
 ## v1.2
 
 Support for media objects. Allow user to specify a URL for media, or if they log in they can upload media files to our hosting. Ideally media objects will have a preview (2d image, or mesh) and will implicitly be interactable. We'll also need to update Hubs so that if there are media-loader objects in the scene, they are not automatically inflated, but are network spawned by the first person to enter the room (since they have network state.)
+
+Support for adding sticky zones.
 
 ## v1.3
 
