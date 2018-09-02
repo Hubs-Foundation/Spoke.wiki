@@ -4,7 +4,7 @@ v1.0 release targets a very specific use case: I want to take a URL from Sketchf
   - I can walk around in the scene
   - Objects will not fall through the floor
   - Users will not spawn on top of one another
-  - There is reasonable lighting
+  - There is reasonable lighting and skybox
   - A nice screenshot is generated for me for the carousel + embeds
   - I don't need my own hosting for the assets
   - There's a landing page I can point people to in order to check it out
