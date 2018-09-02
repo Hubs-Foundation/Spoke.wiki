@@ -6,7 +6,7 @@ In this model, each node always has at most one component (beyond the transform.
 
 We'll add a big "Add" button to the bottom right of the viewport, that will let the user add from the following object types:
 
-- Skybox
+- Skybox (at most one allowed in scene)
 - Light (pulls out to light types)
 - Spawn point
 - 3d model
