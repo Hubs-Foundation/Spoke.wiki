@@ -1,4 +1,4 @@
-## v1.0.0
+## v1.0
 
 Release dials back Spoke to "Beginner" mode, which hides asset explorer, "Add" and "Remove" component buttons, and "Add node" from hierarchy. (For now, this just means turning these areas off in code.)
 
