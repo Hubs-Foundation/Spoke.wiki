@@ -5,8 +5,12 @@ v1.0 release targets a very specific use case: I want to take a URL from Sketchf
   - Objects will not fall through the floor
   - Users will not spawn on top of one another
   - There is reasonable lighting
+  - A nice screenshot is generated for me for the carousel + embeds
+  - I don't need my own hosting
 
-The features in this release will also enable the possibility to compose multiple GLTF files into such a scene as well.
+Incidental things that will also be possible to do in this release:
+  - Compose multiple GLTF resources into a scene (eg adding "props" from Sketchfab into a scene, or your own GLTF files)
+  - Exporting the scene to a GLB for use outside of Hubs
 
 This release will dial back Spoke to a "Beginner" mode, which hides the Asset Explorer, "Add" and "Remove" component buttons, and "Add node" from hierarchy. (For now, this just means turning these areas off in code.) These features should be flipped dark, and re-enabled when we launch 2.0 that will be focused on more sophisticated scene authoring.
 
