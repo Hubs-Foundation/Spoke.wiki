@@ -28,9 +28,9 @@ We'll add a big "Add" button to the bottom right of the viewport, that will let 
 
 v1.0 supports nav mesh generation, and the nav mesh is also embedded into the exported GLB as a collision mesh for physics objects. (Objects will go through walls but not the floor)
 
-Animations from Sketchfab/Poly models should be enabled.
+Animations from Sketchfab/Poly models should be enabled via animation behaviors automatically (if possible.)
 
-Scene can be exported to GLB/GLTF.
+Scene can be exported as a Hubs scene, or a secondary action allows exporting to GLB.
 
 Architecture Kit is released separately and promoted from Hubs and probably within Spoke too. There is a tutorial showing a user how to download the kit, customize the textures using Substance Player, and then copying the kit into the Spoke project folder in order to build a space. I don't feel like prefab/variant functionality gates the kit: you can customize the texture using Substance Player before copying the kit into the project.
 
