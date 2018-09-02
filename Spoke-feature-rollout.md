@@ -62,6 +62,8 @@ Turning on "Advanced" mode will re-enable:
 - All components
 - Component Add/Remove button
 - Add generic "Add Node" option
+- Material editor
+- Prefabs/variants
 
-v2.0 will also introduce the new scene format, as well as prefabs/variants for grouping/instancing of objects in the scene.
+v2.0 will also introduce the new scene format.
 
