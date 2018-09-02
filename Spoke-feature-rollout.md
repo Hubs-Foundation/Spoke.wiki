@@ -6,7 +6,8 @@ v1.0 release targets a very specific use case: I want to take a URL from Sketchf
   - Users will not spawn on top of one another
   - There is reasonable lighting
   - A nice screenshot is generated for me for the carousel + embeds
-  - I don't need my own hosting
+  - I don't need my own hosting for the assets
+  - There's a landing page I can point people to in order to check it out
 
 Incidental things that will also be possible to do in this release:
   - Compose multiple GLTF resources into a scene (eg adding "props" from Sketchfab into a scene, or your own GLTF files)
