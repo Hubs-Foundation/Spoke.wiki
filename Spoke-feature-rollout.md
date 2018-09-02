@@ -25,8 +25,6 @@ Architecture Kit is released separately and promoted from Hubs and probably with
 
 Add support for skyboxes that are 360 images, cube maps, and stretch goal of 360 videos.
 
-General UX improvements to consider slotting in anywhere: multi-select, basic grouping in hierarchy view, perspective/orthographic toggle, front/left/side camera toggle, center view on object/origin, pivot point adjustment, hide/show all side panels, quad viewports, snap-to-ground, 
-
 ## v1.2
 
 Support for media objects. Allow user to specify a URL for media, or if they log in they can upload media files to our hosting. Ideally media objects will have a preview (2d image, or mesh) and will implicitly be interactable. We'll also need to update Hubs so that if there are media-loader objects in the scene, they are not automatically inflated, but are network spawned by the first person to enter the room (since they have network state.)
@@ -49,3 +47,7 @@ Turning on "Advanced" mode will re-enable:
 - Add generic "Add Node" option
 
 v2.0 will also introduce the new scene format, as well as prefabs/variants for grouping/instancing of objects in the scene.
+
+--
+
+General UX improvements to consider slotting in anywhere: multi-select, basic grouping in hierarchy view, perspective/orthographic toggle, front/left/side camera toggle, center view on object/origin, pivot point adjustment, hide/show all side panels, quad viewports, snap-to-ground.
