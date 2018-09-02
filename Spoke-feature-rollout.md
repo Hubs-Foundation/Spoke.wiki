@@ -1,6 +1,14 @@
 ## v1.0
 
-Release dials back Spoke to "Beginner" mode, which hides asset explorer, "Add" and "Remove" component buttons, and "Add node" from hierarchy. (For now, this just means turning these areas off in code.)
+v1.0 release targets a very specific use case: I want to take a URL from Sketchfab or Poly, or my own existing GLTF file, and turn it into a usable Hubs scene. This means:
+  - I can walk around in the scene
+  - Objects will not fall through the floor
+  - Users will not spawn on top of one another
+  - There is reasonable lighting
+
+The features in this release will also enable the possibility to compose multiple GLTF files into such a scene as well.
+
+This release will dial back Spoke to a "Beginner" mode, which hides the Asset Explorer, "Add" and "Remove" component buttons, and "Add node" from hierarchy. (For now, this just means turning these areas off in code.) These features should be flipped dark, and re-enabled when we launch 2.0 that will be focused on more sophisticated scene authoring.
 
 In this model, each node always has at most one component (beyond the transform.) Icons in the hierarchy are determined by the first component on the node. (For example, if its a light component, it has a light icon.)
 
