@@ -32,7 +32,7 @@ Animations from Sketchfab/Poly models should be enabled via animation behaviors 
 
 Scene can be exported as a Hubs scene, or a secondary action allows exporting to GLB.
 
-Architecture Kit is released separately and promoted from Hubs and probably within Spoke too. There is a tutorial showing a user how to download the kit, customize the textures using Substance Player, and then copying the kit into the Spoke project folder in order to build a space. I don't feel like prefab/variant functionality gates the kit: you can customize the texture using Substance Player before copying the kit into the project.
+Architecture Kit is released separately and promoted from Hubs and probably within Spoke too. There is a tutorial showing a user how to download the kit, customize the textures using Substance Player, and then copying the kit into the Spoke project folder in order to build a space. I don't feel like prefab/variant functionality gates the kit: you can customize the texture using Substance Player before copying the kit into the project, and slapping together a scene is pretty easy to do by just manually placing every piece and using duplicate object.
 
 ## v1.1
 
