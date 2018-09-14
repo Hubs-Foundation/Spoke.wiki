@@ -6,7 +6,7 @@
 <tr><td> Scale Tool </td>	<td><kbd> R </kbd></td>				<td> Only in the Viewport panel </td></tr>
 <tr><td> Focus Selection </td>	<td><kbd> F </kbd></td>				<td> Only in the Viewport panel </td></tr>
 <tr><td> Toggle Snap </td>	<td><kbd> S </kbd></td>				<td> Only in the Viewport panel </td></tr>
-<tr><td> Toggle Global/Local</td>	<td><kbd> X </kbd></td>				<td> Only in the Viewport panel </td></tr>
+<tr><td> Toggle Global/Local</td>	<td><kbd> D </kbd></td>				<td> Only in the Viewport panel </td></tr>
 <tr><td> Delete </td>		<td><kbd> Delete </kbd></td>			<td> In the Viewport panel and the Hierarchy panel </td></tr>
 <tr><td> Duplicate </td>	<td><kbd> Ctrl/Cmd + D </kbd></td>		<td> In the Viewport panel and the Hierarchy panel </td></tr>
 <tr><td> Undo </td>		<td><kbd> Ctrl/Cmd + Z </kbd></td>		<td> In the Viewport panel and the Hierarchy panel </td></tr>
