@@ -14,8 +14,8 @@
 <tr><td> Redo </td>			<td><kbd> Ctrl/Cmd + Shift + Z </kbd></td>		<td> In the Viewport panel and the Hierarchy panel </td></tr>
 <tr><td> Save </td>			<td><kbd> Ctrl/Cmd + S </kbd></td>			<td> In the Viewport panel and the Hierarchy panel </td></tr>
 <tr><td> Save As </td>			<td><kbd> Ctrl/Cmd + Shift + S </kbd></td>		<td> In the Viewport panel and the Hierarchy panel </td></tr>
-<tr><td> Scrub faster </td>		<td><kbd> Shift </kbd></td>				<td> While scrubbing numeric properties in the Properties panel </td></tr>
-<tr><td> Scrub slower </td>		<td><kbd> Ctrl </kbd></td>				<td> While scrubbing numeric properties in the Properties panel </td></tr>
+<tr><td> Scrub faster </td>		<td><kbd> Shift </kbd></td>				<td> While scrubbing numeric properties </td></tr>
+<tr><td> Scrub slower </td>		<td><kbd> Ctrl </kbd></td>				<td> While scrubbing numeric properties </td></tr>
 </table>
 
 ## Mouse
