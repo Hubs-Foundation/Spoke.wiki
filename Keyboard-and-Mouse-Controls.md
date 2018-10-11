@@ -1,3 +1,5 @@
+## Keyboard
+
 <table>
 <tr><th> Action </th>			<th> Key </th>						<th> Notes </th></tr>
 <tr><td> Move Tool </td>		<td><kbd> W </kbd></td>					<td> Only in the Viewport panel </td></tr>
@@ -14,4 +16,14 @@
 <tr><td> Save As </td>			<td><kbd> Ctrl/Cmd + Shift + S </kbd></td>		<td> In the Viewport panel and the Hierarchy panel </td></tr>
 <tr><td> Scrub faster </td>		<td><kbd> Shift </kbd></td>				<td> While scrubbing numeric properties </td></tr>
 <tr><td> Scrub slower </td>		<td><kbd> Ctrl </kbd></td>				<td> While scrubbing numeric properties </td></tr>
+</table>
+
+## Mouse
+
+<table>
+<tr><th> Action </th>			<th> Button </th>					<th> Notes </th></tr>
+<tr><td> Rotate Scene </td>		<td><kbd> LMB </kbd></td>				<td> In the Viewport panel </td></tr>
+<tr><td> Pan Scene </td>		<td><kbd> RMB </kbd></td>				<td> In the Viewport panel </td></tr>
+<tr><td> Zoom Scene </td>		<td><kbd> Scrollwheel </kbd></td>			<td> In the Viewport panel </td></tr>
+<tr><td> Fast Zoom </td>		<td><kbd> MMB </kbd></td>				<td> In the Viewport panel </td></tr>
 </table>
