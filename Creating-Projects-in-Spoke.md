@@ -1,4 +1,3 @@
-## Creating Projects
 Go to [hubs.mozilla.com/spoke](https://hubs.mozilla.com/spoke) in your web browser. If this is your first time that you’ve used Spoke, you will have the option to follow a tutorial to get you familiar with the features. You can go through the tutorial to get a sense of the basics, or skip it if you are relatively comfortable with 3D editing controls.
 
 ## From Templates
