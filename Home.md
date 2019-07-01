@@ -5,6 +5,7 @@ Spoke is an online 3D scene editor developed by the Mozilla Mixed Reality team. 
 ### Getting Started with Spoke
 * [Creating Projects in Spoke](https://github.com/mozilla/Spoke/wiki/Creating-Projects-in-Spoke)
 * [Adding Scene Content](https://github.com/mozilla/Spoke/wiki/Adding-Scene-Content)
+* [Publishing to Hubs](https://github.com/mozilla/Spoke/wiki/Publishing-to-Hubs)
 
 ### Controls
 * [Keyboard and Mouse Controls](https://github.com/mozilla/Spoke/wiki/Keyboard-and-Mouse-Controls)
