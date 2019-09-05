@@ -6,11 +6,15 @@
 <tr><td> Rotate Tool </td>		<td> E </td>					<td> Only in the Viewport panel </td></tr>
 <tr><td> Scale Tool </td>		<td> R </td>					<td> Only in the Viewport panel </td></tr>
 <tr><td> Focus Selection </td>		<td> F </td>					<td> Only in the Viewport panel </td></tr>
-<tr><td> Toggle Global/Local Rotation Mode</td>	<td> Z </td>					<td> Only in the Viewport panel </td></tr>
-<tr><td> Toggle Snap Mode </td>		<td> X </td>					<td> Only in the Viewport panel </td></tr>
+<tr><td> Toggle Global/Local Transform Space</td>	<td> Z </td>					<td> Only in the Viewport panel </td></tr>
+<tr><td> Toggle Center/Selection Pivot </td>		<td> X </td>					<td> Only in the Viewport panel </td></tr>
+<tr><td> Toggle Snap Mode </td>		<td> C </td>					<td> Only in the Viewport panel </td></tr>
 <tr><td> Invert Snap Mode </td>		<td> Ctrl/Cmd </td>				<td> While dragging objects in the Viewport panel </td></tr>
 <tr><td> Delete </td>			<td> Delete, Backspace </td>	<td> In the Viewport panel and the Hierarchy panel </td></tr>
 <tr><td> Duplicate </td>		<td> Ctrl/Cmd + D </td>			<td> In the Viewport panel and the Hierarchy panel </td></tr>
+<tr><td> Group Selected </td>		<td> Ctrl/Cmd + G </td>			<td> In the Viewport panel and the Hierarchy panel </td></tr>
+<tr><td> Copy Selected </td>		<td> Ctrl/Cmd + C </td>			<td> In the Viewport panel and the Hierarchy panel </td></tr>
+<tr><td> Paste Selected </td>		<td> Ctrl/Cmd + V </td>			<td> In the Viewport panel and the Hierarchy panel </td></tr>
 <tr><td> Undo </td>			<td> Ctrl/Cmd + Z </td>			<td> In the Viewport panel and the Hierarchy panel </td></tr>
 <tr><td> Redo </td>			<td> Ctrl/Cmd + Shift + Z </td>		<td> In the Viewport panel and the Hierarchy panel </td></tr>
 <tr><td> Save </td>			<td> Ctrl/Cmd + S </td>			<td> In the Viewport panel and the Hierarchy panel </td></tr>
