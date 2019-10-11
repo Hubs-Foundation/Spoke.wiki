@@ -2,12 +2,16 @@
 
 <table>
 <tr><th> Action </th>			<th> Key </th>						<th> Notes </th></tr>
-<tr><td> Move Tool </td>		<td> W </td>					<td> Only in the Viewport panel </td></tr>
-<tr><td> Rotate Tool </td>		<td> E </td>					<td> Only in the Viewport panel </td></tr>
-<tr><td> Scale Tool </td>		<td> R </td>					<td> Only in the Viewport panel </td></tr>
+<tr><td> Translate Tool </td>		<td> T </td>					<td> Only in the Viewport panel </td></tr>
+<tr><td> Rotate Tool </td>		<td> R </td>					<td> Only in the Viewport panel </td></tr>
+<tr><td> Scale Tool </td>		<td> Y </td>					<td> Only in the Viewport panel </td></tr>
 <tr><td> Focus Selection </td>		<td> F </td>					<td> Only in the Viewport panel </td></tr>
 <tr><td> Toggle Global/Local Transform Space</td>	<td> Z </td>					<td> Only in the Viewport panel </td></tr>
 <tr><td> Toggle Center/Selection Pivot </td>		<td> X </td>					<td> Only in the Viewport panel </td></tr>
+<tr><td> Increase Grid Height</td>		<td> = </td>					<td> Only in the Viewport panel </td></tr>
+<tr><td> Decrease Grid Height</td>		<td> - </td>					<td> Only in the Viewport panel </td></tr>
+<tr><td> Rotate Selected Object Left</td>		<td> Q </td>					<td> Only in the Viewport panel </td></tr>
+<tr><td> Rotate Selected Object Right</td>		<td> E </td>					<td> Only in the Viewport panel </td></tr>
 <tr><td> Toggle Snap Mode </td>		<td> C </td>					<td> Only in the Viewport panel </td></tr>
 <tr><td> Invert Snap Mode </td>		<td> Ctrl/Cmd </td>				<td> While dragging objects in the Viewport panel </td></tr>
 <tr><td> Delete </td>			<td> Delete, Backspace </td>	<td> In the Viewport panel and the Hierarchy panel </td></tr>
