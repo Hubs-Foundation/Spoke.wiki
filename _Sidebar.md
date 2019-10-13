@@ -1,5 +1,3 @@
-* [Home](https://github.com/MozillaReality/hubs-editor/wiki)
-
 # Getting Started
 * [Creating Projects in Spoke](https://github.com/mozilla/Spoke/wiki/Creating-Projects-in-Spoke)
 * [Adding Scene Content](https://github.com/mozilla/Spoke/wiki/Adding-Scene-Content)
