@@ -24,6 +24,8 @@
 <tr><td> Save </td>			<td> Ctrl/Cmd + S </td>			<td> In the Viewport panel and the Hierarchy panel </td></tr>
 <tr><td> Scrub faster </td>		<td> Shift </td>				<td> While scrubbing numeric properties </td></tr>
 <tr><td> Scrub slower </td>		<td> Alt/Option </td>				<td> While scrubbing numeric properties </td></tr>
+<tr><td> Multi-item selection </td>		<td> Shift + Left Mouse Button </td>				<td> In the Viewport panel and the Hierarchy panel </td></tr>
+<tr><td> Multi-item list selection </td>		<td> Shift + Up/Down arrow key </td>				<td> Only in the Hierarchy panel </td></tr>
 </table>
 
 ## Mouse
